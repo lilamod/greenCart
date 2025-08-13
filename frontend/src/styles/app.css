@@ -1,0 +1,11 @@
+body{ font-family: Arial, sans-serif; margin:0 }
+.nav{ display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:linear-gradient(90deg,#6b46c1,#b794f4); color:white }
+.nav .links a, .nav .links button{ margin-left:12px; color:white; text-decoration:none }
+.container{ padding:20px }
+.kpi-row{ display:flex; gap:12px }
+.kpi{ background:#fff; padding:12px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,0.1); min-width:140px }
+.charts{ display:flex; gap:12px; margin-top:12px }
+.chart-card{ background:#fff; padding:12px; border-radius:8px }
+.form-card, .crud-card, .result-card{ background:#fff; padding:12px; margin-top:12px }
+.login-card{ max-width:320px; margin:40px auto; padding:16px; background:#fff }
+@media(max-width:700px){ .kpi-row{ flex-direction:column } .charts{ flex-direction:column } }
